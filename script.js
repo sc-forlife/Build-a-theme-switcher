@@ -21,6 +21,8 @@ themeSwitch.addEventListener("click", () => {
 listTheme.forEach((list) => {
   list.addEventListener("click", () => {
     const id = list.getAttribute("id");
+
+    //add class to the body
     bodyEl.classList.forEach((item) => {
       bodyEl.classList.remove(item);
     });

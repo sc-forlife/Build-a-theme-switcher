@@ -1,5 +1,4 @@
 body {
-  margin: 0;
   font-family: sans-serif;
   transition: color 0.3s;
 }
@@ -7,10 +6,21 @@ body {
 ul {
   margin: 0;
   padding: 0;
+  width: 100px;
 }
 
 li {
   list-style-type: none;
+  padding: 10px;
+  border: 1px solid black;
+  transition:
+    border-bottom 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+li:hover {
+  border-bottom: solid rgb(0, 0, 49) 2px;
+  box-shadow: 5px 5px 10px black;
 }
 
 #status {
@@ -23,6 +33,19 @@ li {
 }
 
 .theme-dark {
-  background-color: black;
+  background-color: rgb(30, 30, 30);
   color: white;
+}
+#theme-light {
+  background-color: white;
+  color: rgb(0, 0, 0);
+}
+
+#theme-dark {
+  background-color: rgb(30, 30, 30);
+  color: rgb(255, 255, 255);
+}
+
+.theme-ul-dark {
+  border-color: white;
 }
